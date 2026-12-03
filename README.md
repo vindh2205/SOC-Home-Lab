@@ -16,14 +16,12 @@ The lab uses Kali Linux as the attacker machine, Ubuntu Server as the victim mac
 
 ## 3. Tools & Technologies
 
-| Tool | Purpose |
-
-| Kali Linux | Attack simulation |
-| Ubuntu Server | Target machine |
-| Splunk Enterprise | Security monitoring and log analysis |
-| Splunk Universal Forwarder | Log forwarding |
-| Nmap | Network scanning |
-| Ping | Network connectivity testing |
+- **Kali Linux:** Attack simulation
+- **Ubuntu Server:** Target machine
+- **Splunk Enterprise:** Security monitoring and log analysis
+- **Splunk Universal Forwarder:** Log forwarding
+- **Nmap:** Network scanning
+- **Ping:** Network connectivity testing
 
 ## 4. Implementation
 
